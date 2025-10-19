@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bites Café 🍓 | Order</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            font-family: 'Poppins', sans-serif;
+        }
+        .navbar {
+            background-color: #ffb6c1;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: white;
+            font-size: 1.7rem;
+            font-family: 'Dancing Script', cursive;
+        }
+        .nav-link {
+            color: white;
+            font-weight: 500;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        .container {
+            background-color: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 60px auto;
+            max-width: 650px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #ff6699;
+            text-align: center;
+            font-size: 2.7rem;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #ff6699;
+            font-weight: 600;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ffb6c1;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: all 0.2s;
+        }
+        input[type="text"]:focus {
+            border-color: #ff6699;
+            outline: none;
+            box-shadow: 0 0 4px #ffc2d1;
+        }
+
+        /* Button */
+        button {
+            background-color: #ff6699;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 25px;
+            width: 100%;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            font-size: 1rem;
+            transition: 0.3s ease;
+        }
+        button:hover {
+            background-color: #ff4d88;
+            transform: scale(1.02);
+        }
+        #show {
+            font-weight: bold;
+            color: #ff6699;
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 2px dashed #ffcce0;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            cursor: pointer;
+        }
+        label:hover {
+            color: #ff4d88;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Sweet Bites Café 🍓</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="order.html" class="nav-link active">Order</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Sweet Bites Order Form 🧁</h1>
+        <p class="text-center text-muted">Choose your favorite treats and place your order below 💖</p>
+
+        <h3>Menu:</h3>
+        <label><input type="checkbox" id="item1" value=79.99> Vanilla Cupcake – ₱79.99</label>
+        <label><input type="checkbox" id="item2" value=50> Chocolate Cupcake – ₱50</label>
+        <label><input type="checkbox" id="item3" value=150> Red Velvet Cupcake – ₱60</label>
+        <label><input type="checkbox" id="item4" value=30> Strawberry Cupcake – ₱30</label>
+        <label><input type="checkbox" id="item5" value=20> Lemon Cupcake – ₱20</label>
+
+        <h3>Customer Details:</h3>
+        <input type="text" id="customer" placeholder="Customer Name 💕">
+        <input type="text" id="address" placeholder="Address 🏡">
+        <input type="text" id="contact_number" placeholder="Contact Number 📱">
+        
+        <button py-click="create_order">Submit Order 🍰</button>
+
+        <div id="order_output1"></div>
+        <div id="order_output2"></div>
+        <div id="order_output3"></div>
+        <div id="show"></div>
+    </div>
+
+    <footer>© 2025 Sweet Bites Café | Made with 💖 by Janine</footer>
+
+    <script type="py" src="main.py"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
